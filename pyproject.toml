@@ -1,0 +1,21 @@
+[project]
+name = "mcp-longchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-groq>=1.2.1",
+    "langchain-mcp-adapters>=0.3.2",
+    "langgraph>=1.2.24",
+    "mcp>=1.30.0",
+    "colorama>=0.4.6",
+]
+
+[project.scripts]
+mcp-longchain = "mcp_longchain:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

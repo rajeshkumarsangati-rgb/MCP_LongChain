@@ -1,0 +1,11 @@
+langchain-groq
+langchain
+langchain-mcp-adapters
+langgraph
+mcp
+langsmith
+python-dotenv
+langchain-tavily
+langgraph-cli[inmem]
+colorama>=0.4.6
+
